@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería Collage - Hermosa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Fondo decorativo con tulipanes cayendo -->
+    <div class="falling-tulips">
+        <div class="falling-tulip tulip-1"></div>
+        <div class="falling-tulip tulip-2"></div>
+        <div class="falling-tulip tulip-3"></div>
+        <div class="falling-tulip tulip-4"></div>
+        <div class="falling-tulip tulip-5"></div>
+        <div class="falling-tulip tulip-6"></div>
+        <div class="falling-tulip tulip-7"></div>
+        <div class="falling-tulip tulip-8"></div>
+        <div class="falling-tulip tulip-9"></div>
+        <div class="falling-tulip tulip-10"></div>
+        <div class="falling-tulip tulip-11"></div>
+        <div class="falling-tulip tulip-12"></div>
+        <div class="falling-tulip tulip-13"></div>
+        <div class="falling-tulip tulip-14"></div>
+        <div class="falling-tulip tulip-15"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">Galería Visual</h1>
+                <p class="subtitle">Explora una colección hermosa de imágenes y videos</p>
+            </div>
+        </header>
+
+        <main class="gallery-container">
+            <div class="gallery" id="gallery">
+                <!-- Las imágenes y videos se cargarán aquí dinámicamente -->
+            </div>
+        </main>
+
+        <!-- Modal para visualización de galería -->
+        <div class="modal" id="modal">
+            <span class="close" id="closeModal">&times;</span>
+            <div class="modal-content" id="modalContent">
+                <img id="modalImage" alt="Imagen ampliada">
+                <video id="modalVideo" controls style="display:none;">
+                    <source id="modalVideoSource">
+                </video>
+            </div>
+            <div class="modal-nav">
+                <button class="nav-btn prev" id="prevBtn">&#10094;</button>
+                <button class="nav-btn next" id="nextBtn">&#10095;</button>
+            </div>
+        </div>
+
+        <!-- Overlay del modal -->
+        <div class="modal-overlay" id="modalOverlay"></div>
+
+        <footer class="footer">
+            <p>© 2026 Galería Collage. Diseñada con amor.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

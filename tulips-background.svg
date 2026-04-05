@@ -1,0 +1,197 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      @keyframes sway {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        25% { transform: translateY(-15px) rotate(2deg); }
+        50% { transform: translateY(-10px) rotate(0deg); }
+        75% { transform: translateY(-15px) rotate(-2deg); }
+      }
+      
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-20px); }
+      }
+      
+      .tulip {
+        animation: sway 4s ease-in-out infinite;
+      }
+      
+      .tulip:nth-child(1) { animation-delay: 0s; }
+      .tulip:nth-child(2) { animation-delay: 0.5s; }
+      .tulip:nth-child(3) { animation-delay: 1s; }
+      .tulip:nth-child(4) { animation-delay: 1.5s; }
+      .tulip:nth-child(5) { animation-delay: 2s; }
+      .tulip:nth-child(6) { animation-delay: 2.5s; }
+      .tulip:nth-child(7) { animation-delay: 3s; }
+      .tulip:nth-child(8) { animation-delay: 3.5s; }
+      .tulip:nth-child(9) { animation-delay: 0.3s; }
+      .tulip:nth-child(10) { animation-delay: 0.8s; }
+      .tulip:nth-child(11) { animation-delay: 1.3s; }
+      .tulip:nth-child(12) { animation-delay: 1.8s; }
+      .tulip:nth-child(13) { animation-delay: 2.3s; }
+      .tulip:nth-child(14) { animation-delay: 2.8s; }
+      .tulip:nth-child(15) { animation-delay: 3.3s; }
+    </style>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fondo gradiente -->
+  <rect width="1400" height="800" fill="url(#bgGradient)"/>
+  
+  <!-- Grupo de tulipanes -->
+  <g>
+    <!-- Tulipán 1 - Rojo -->
+    <g class="tulip" transform="translate(100, 650)">
+      <line x1="0" y1="0" x2="0" y2="-80" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-85" rx="8" ry="12" fill="#e63946"/>
+      <ellipse cx="0" cy="-90" rx="6" ry="14" fill="#f1474e"/>
+      <ellipse cx="8" cy="-85" rx="8" ry="12" fill="#e63946"/>
+      <ellipse cx="-5" cy="-70" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-72" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 2 - Rosado -->
+    <g class="tulip" transform="translate(250, 680)">
+      <line x1="0" y1="0" x2="0" y2="-75" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-80" rx="8" ry="12" fill="#ff69b4"/>
+      <ellipse cx="0" cy="-85" rx="6" ry="14" fill="#ff85c1"/>
+      <ellipse cx="8" cy="-80" rx="8" ry="12" fill="#ff69b4"/>
+      <ellipse cx="-5" cy="-65" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-67" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 3 - Amarillo -->
+    <g class="tulip" transform="translate(400, 700)">
+      <line x1="0" y1="0" x2="0" y2="-82" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-87" rx="8" ry="12" fill="#ffd60a"/>
+      <ellipse cx="0" cy="-92" rx="6" ry="14" fill="#ffea3d"/>
+      <ellipse cx="8" cy="-87" rx="8" ry="12" fill="#ffd60a"/>
+      <ellipse cx="-5" cy="-72" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-74" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 4 - Púrpura -->
+    <g class="tulip" transform="translate(550, 670)">
+      <line x1="0" y1="0" x2="0" y2="-78" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-83" rx="8" ry="12" fill="#a855f7"/>
+      <ellipse cx="0" cy="-88" rx="6" ry="14" fill="#c084fc"/>
+      <ellipse cx="8" cy="-83" rx="8" ry="12" fill="#a855f7"/>
+      <ellipse cx="-5" cy="-68" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-70" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 5 - Naranja -->
+    <g class="tulip" transform="translate(700, 690)">
+      <line x1="0" y1="0" x2="0" y2="-80" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-85" rx="8" ry="12" fill="#ff8c00"/>
+      <ellipse cx="0" cy="-90" rx="6" ry="14" fill="#ffa500"/>
+      <ellipse cx="8" cy="-85" rx="8" ry="12" fill="#ff8c00"/>
+      <ellipse cx="-5" cy="-70" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-72" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 6 - Rojo Oscuro -->
+    <g class="tulip" transform="translate(850, 710)">
+      <line x1="0" y1="0" x2="0" y2="-77" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-82" rx="8" ry="12" fill="#c41e3a"/>
+      <ellipse cx="0" cy="-87" rx="6" ry="14" fill="#d63447"/>
+      <ellipse cx="8" cy="-82" rx="8" ry="12" fill="#c41e3a"/>
+      <ellipse cx="-5" cy="-67" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-69" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 7 - Rosa Fucsia -->
+    <g class="tulip" transform="translate(1000, 685)">
+      <line x1="0" y1="0" x2="0" y2="-81" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-86" rx="8" ry="12" fill="#ff1493"/>
+      <ellipse cx="0" cy="-91" rx="6" ry="14" fill="#ff69b4"/>
+      <ellipse cx="8" cy="-86" rx="8" ry="12" fill="#ff1493"/>
+      <ellipse cx="-5" cy="-71" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-73" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 8 - Azul Cielo -->
+    <g class="tulip" transform="translate(1150, 695)">
+      <line x1="0" y1="0" x2="0" y2="-79" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-84" rx="8" ry="12" fill="#00bfff"/>
+      <ellipse cx="0" cy="-89" rx="6" ry="14" fill="#1e90ff"/>
+      <ellipse cx="8" cy="-84" rx="8" ry="12" fill="#00bfff"/>
+      <ellipse cx="-5" cy="-69" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-71" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 9 - Coral -->
+    <g class="tulip" transform="translate(1300, 705)">
+      <line x1="0" y1="0" x2="0" y2="-76" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-81" rx="8" ry="12" fill="#ff7f50"/>
+      <ellipse cx="0" cy="-86" rx="6" ry="14" fill="#ff8c69"/>
+      <ellipse cx="8" cy="-81" rx="8" ry="12" fill="#ff7f50"/>
+      <ellipse cx="-5" cy="-66" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-68" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 10 - Verde Esmeralda -->
+    <g class="tulip" transform="translate(175, 720)">
+      <line x1="0" y1="0" x2="0" y2="-74" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-79" rx="8" ry="12" fill="#50c878"/>
+      <ellipse cx="0" cy="-84" rx="6" ry="14" fill="#7bed9f"/>
+      <ellipse cx="8" cy="-79" rx="8" ry="12" fill="#50c878"/>
+      <ellipse cx="-5" cy="-64" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-66" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 11 - Magenta -->
+    <g class="tulip" transform="translate(325, 740)">
+      <line x1="0" y1="0" x2="0" y2="-83" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-88" rx="8" ry="12" fill="#e60074"/>
+      <ellipse cx="0" cy="-93" rx="6" ry="14" fill="#ff1493"/>
+      <ellipse cx="8" cy="-88" rx="8" ry="12" fill="#e60074"/>
+      <ellipse cx="-5" cy="-73" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-75" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 12 - Oro -->
+    <g class="tulip" transform="translate(475, 725)">
+      <line x1="0" y1="0" x2="0" y2="-80" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-85" rx="8" ry="12" fill="#ffb700"/>
+      <ellipse cx="0" cy="-90" rx="6" ry="14" fill="#ffc700"/>
+      <ellipse cx="8" cy="-85" rx="8" ry="12" fill="#ffb700"/>
+      <ellipse cx="-5" cy="-70" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-72" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 13 - Turquesa -->
+    <g class="tulip" transform="translate(625, 705)">
+      <line x1="0" y1="0" x2="0" y2="-82" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-87" rx="8" ry="12" fill="#40e0d0"/>
+      <ellipse cx="0" cy="-92" rx="6" ry="14" fill="#5fffc0"/>
+      <ellipse cx="8" cy="-87" rx="8" ry="12" fill="#40e0d0"/>
+      <ellipse cx="-5" cy="-72" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-74" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 14 - Violeta -->
+    <g class="tulip" transform="translate(775, 735)">
+      <line x1="0" y1="0" x2="0" y2="-78" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-83" rx="8" ry="12" fill="#9d00ff"/>
+      <ellipse cx="0" cy="-88" rx="6" ry="14" fill="#b700ff"/>
+      <ellipse cx="8" cy="-83" rx="8" ry="12" fill="#9d00ff"/>
+      <ellipse cx="-5" cy="-68" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-70" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+    
+    <!-- Tulipán 15 - Salmón -->
+    <g class="tulip" transform="translate(925, 715)">
+      <line x1="0" y1="0" x2="0" y2="-81" stroke="#2d5016" stroke-width="3"/>
+      <ellipse cx="-8" cy="-86" rx="8" ry="12" fill="#fa8072"/>
+      <ellipse cx="0" cy="-91" rx="6" ry="14" fill="#ff9999"/>
+      <ellipse cx="8" cy="-86" rx="8" ry="12" fill="#fa8072"/>
+      <ellipse cx="-5" cy="-71" rx="3" ry="5" fill="#2d5016"/>
+      <ellipse cx="5" cy="-73" rx="3" ry="5" fill="#2d5016"/>
+    </g>
+  </g>
+</svg>
